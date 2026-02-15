@@ -2,7 +2,7 @@
 
 A pixel-perfect, responsive recreation of the [Hyrup](https://hyrup.in) landing page, built with **React**, **Vite**, and **Tailwind CSS**.
 
-🔗 **Live Demo**: [Insert Vercel/Netlify Link Here]
+🔗 **Live Demo**: [Link to website](https://hyrupfrontend.vercel.app/)
 
 ---
 
@@ -66,18 +66,8 @@ Beyond the core requirements, I implemented several enhancements:
 -   **Asset Reconstruction**: Recreating the complex background SVG animations without the original files required analyzing the source DOM and porting the SVG code into React components (`BackgroundShapes.jsx`).
 -   **Color System**: The initial Hex color variables didn't work with Tailwind's opacity modifiers. I had to refactor the CSS variables to use RGB channels to support classes like `bg-accent/10`.
 
-## 📸 Screenshots
-
-| Desktop | Mobile |
-|:-------:|:------:|
-| ![Desktop Screenshot](path/to/desktop.png) | ![Mobile Screenshot](path/to/mobile.png) |
-
----
-
-## lighthouse Score
--   **Performance**: 95+
--   **Accessibility**: 100
+## PageSpeed Insights
+-   **Performance**: 99
+-   **Accessibility**: 94
 -   **Best Practices**: 100
--   **SEO**: 100
-
-_(Run Lighthouse in Chrome DevTools to verify)_
+-   **SEO**: 91
